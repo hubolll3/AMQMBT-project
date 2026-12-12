@@ -37,7 +37,7 @@ dρ/dt = -i[H_Hub, ρ] + Σ_j ( L_j ρ L_j† - ½{L_j† L_j, ρ} ),     L_j = 
   observation time, once particle survival is accounted for?
 
 ## Repository layout
-
+**ALL CODING DONE WITH CLAUDE!**
 ```
 .
 ├── README.md
@@ -47,7 +47,6 @@ dρ/dt = -i[H_Hub, ρ] + Σ_j ( L_j ρ L_j† - ½{L_j† L_j, ρ} ),     L_j = 
     ├── error_analysis/           exact Lindblad vs. MPS error sweep (outcome 2)
     └── spectral_func_analysis/   exact time-resolved spectral function (insulator vs. metal)
 ```
-ALL CODING DONE WITH CLAUDE.
 
 ### `code/mps_simulations/`: trajectories, correlations and the loss pulse
 
